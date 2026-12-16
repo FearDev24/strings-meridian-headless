@@ -1,0 +1,1 @@
+{"spells":[{"type":"target","level_req":1,"name":"Hit","group":"attack","aggressive":true,"id":"test_hit","base":[2,4],"cooldown_ms":2000,"vocations":["mage","cleric","archer","warrior"],"range_tiles":5}]}

@@ -1,0 +1,1 @@
+{"monsters":[{"id":"rat","name":"rat","size":16,"bestiary_class":"harmless","hp":20,"xp":5,"step_ms":420,"attack":[0,6],"attack_range":1,"attack_interval_ms":2000,"attack_element":"physical","defense":2,"armor":1,"resistances":{"physical":0.0,"fire":-0.1,"ice":0.0,"energy":0.0,"earth":0.2,"death":0.0,"holy":0.0},"aggro_radius":5,"leash_radius":10}]}
